@@ -1,0 +1,26 @@
+/root/miniconda3/envs/ATADD/lib/python3.10/site-packages/librosa/util/files.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+/root/miniconda3/envs/ATADD/lib/python3.10/site-packages/torch/__init__.py:614: UserWarning: torch.set_default_tensor_type() is deprecated as of PyTorch 2.1, please use torch.set_default_dtype() and torch.set_default_device() as alternatives. (Triggered internally at ../torch/csrc/tensor/python_tensor.cpp:451.)
+  _C._set_default_tensor_type(t)
+usage: main_train.py [-h] [--seed SEED]
+                     [--atadd_t1_train_audio ATADD_T1_TRAIN_AUDIO]
+                     [--atadd_t1_train_label ATADD_T1_TRAIN_LABEL]
+                     [--atadd_t1_dev_audio ATADD_T1_DEV_AUDIO]
+                     [--atadd_t1_dev_label ATADD_T1_DEV_LABEL]
+                     [--atadd_t1_eval_audio ATADD_T1_EVAL_AUDIO] [--xlsr XLSR]
+                     [--wavlm WAVLM] [--mert MERT] [-o OUT_FOLD]
+                     [--audio_len AUDIO_LEN]
+                     [-m {specresnet,aasist,ft-w2v2aasist,fr-wavlmaasist,fr-mertaasist,fr-w2v2aasist,ft-wavlmaasist,ft-mertaasist,pt-w2v2aasist,wpt-w2v2aasist,pt-wavlmaasist,wpt-wavlmaasist,pt-mertaasist,wpt-mertaasist}]
+                     [--prompt_dim PROMPT_DIM]
+                     [--num_prompt_tokens NUM_PROMPT_TOKENS]
+                     [--pt_dropout PT_DROPOUT]
+                     [--num_wavelet_tokens NUM_WAVELET_TOKENS]
+                     [--num_epochs NUM_EPOCHS] [--batch_size BATCH_SIZE]
+                     [--lr LR] [--lr_decay LR_DECAY] [--interval INTERVAL]
+                     [--beta_1 BETA_1] [--beta_2 BETA_2] [--eps EPS]
+                     [--gpu GPU] [--num_workers NUM_WORKERS]
+                     [--train_task {atadd-track1,atadd-track2}]
+                     [--base_loss {ce,bce}] [--continue_training]
+                     [--save_best_by {loss,eer,f1}] [--SAM SAM] [--ASAM ASAM]
+                     [--CSAM CSAM]
+main_train.py: error: unrecognized arguments: --rawboost --algo 5 --codec_aug --resample_aug
